@@ -1,0 +1,8 @@
+# Python 3.9; CUDA-enabled PyTorch wheels are installed separately as in README.
+torch==2.1.0
+torchvision==0.16.0
+numpy==1.26.4
+matplotlib==3.9.4
+tqdm==4.67.1
+scikit-learn==1.6.1
+pandas==2.2.3
